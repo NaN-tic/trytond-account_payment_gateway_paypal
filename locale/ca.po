@@ -16,7 +16,7 @@ msgstr "Correu electrònic"
 
 msgctxt "field:account.payment.gateway,paypal_method:"
 msgid "Paypal Methods"
-msgstr ""
+msgstr "Mètodes de PayPal"
 
 msgctxt "field:account.payment.gateway,paypal_password:"
 msgid "Password"
@@ -28,7 +28,7 @@ msgstr "Firma"
 
 msgctxt "field:account.payment.gateway,paypal_username:"
 msgid "Username"
-msgstr ""
+msgstr "Nom d'usuari"
 
 msgctxt "help:account.payment.gateway,paypal_client_id:"
 msgid "Paypal Rest APP Client ID"
@@ -44,21 +44,22 @@ msgstr "Paypal correu electrònic del compte"
 
 msgctxt "help:account.payment.gateway,paypal_method:"
 msgid "Select a API Paypal method to connect."
-msgstr ""
+msgstr "Selecciona un mètode de l’API de PayPal per connectar-t’hi."
 
 msgctxt "help:account.payment.gateway,paypal_password:"
 msgid "Paypal Password Soap API"
-msgstr ""
+msgstr "Contrasenya de l'API SOAP de PayPal"
 
 msgctxt "help:account.payment.gateway,paypal_signature:"
 msgid "Paypal Signature Soap API"
-msgstr ""
+msgstr "Signatura de l'API SOAP de PayPal"
 
 msgctxt "help:account.payment.gateway,paypal_username:"
 msgid "Paypal Username Soap API"
-msgstr ""
+msgstr "Nom d'usuari de l'API SOAP de PayPal"
 
 msgctxt "model:ir.message,text:paypal_client"
 msgid ""
 "Register for a Paypal developer account and get your client_id and secret"
 msgstr ""
+"Crea un compte de desenvolupador de PayPal i obtén el client_id i el secret."
